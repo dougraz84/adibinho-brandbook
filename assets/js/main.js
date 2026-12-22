@@ -81,10 +81,15 @@
   }));
 
   /* o case do episódio só aparece quando o arquivo está no ar */
-  const epCase = $('.case-ep');
-  if (epCase) fetch('assets/video/ep-modelo.mp4', { method: 'HEAD' })
-    .then(r => { if (!r.ok) throw new Error('sem episódio'); const v = $('video', epCase); v.src = v.dataset.src; })
-    .catch(() => { epCase.remove(); $$('[data-noep]').forEach(el => { el.textContent = el.dataset.noep; }); });
+  const epSec = $('#episodio');
+  if (epSec) fetch('assets/video/ep-modelo.mp4', { method: 'HEAD' })
+    .then(r => { if (!r.ok) throw new Error('sem episódio'); const v = $('video', epSec); v.src = v.dataset.src; })
+    .catch(() => {
+      epSec.remove();
+      $$('[data-ep-link]').forEach(a => a.remove());
+      $$('[data-noep]').forEach(el => { el.textContent = el.dataset.noep; });
+      const cta = $('#heroCta'); if (cta) cta.setAttribute('href', '#cases');
+    });
 
   /* players dos cases */
   $$('[data-player]').forEach(p => {
@@ -165,23 +170,4 @@
   /* órbita do ecossistema */
   $$('#nodes a').forEach((a, i, all) => a.style.setProperty('--a', (i * 360 / all.length) + 'deg'));
 
-  /* anexo: rodam sem som quando aparecem */
-  const vio = new IntersectionObserver(es => es.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting && !reduce) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
-  }), { threshold: 0.35 });
-  $$('.shot video').forEach(v => vio.observe(v));
-
-  /* lightbox com som */
-  const lb = $('#lightbox'), lbv = $('video', lb);
-  $$('.shot').forEach(s => s.addEventListener('click', () => {
-    player.pause();
-    $$('[data-player] video').forEach(o => o.pause());
-    lbv.src = s.dataset.src; lbv.muted = false;
-    lb.showModal(); lbv.play().catch(() => {});
-  }));
-  const closeLb = () => { lbv.pause(); lb.close(); };
-  $('.lb-close', lb).addEventListener('click', closeLb);
-  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-  lb.addEventListener('close', () => { lbv.pause(); lbv.removeAttribute('src'); lbv.load(); });
 })();
