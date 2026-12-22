@@ -83,7 +83,7 @@
   /* o case do episódio só aparece quando o arquivo está no ar */
   const epCase = $('.case-ep');
   if (epCase) fetch('assets/video/ep-modelo.mp4', { method: 'HEAD' })
-    .then(r => { if (!r.ok) throw new Error('sem episódio'); })
+    .then(r => { if (!r.ok) throw new Error('sem episódio'); const v = $('video', epCase); v.src = v.dataset.src; })
     .catch(() => { epCase.remove(); $$('[data-noep]').forEach(el => { el.textContent = el.dataset.noep; }); });
 
   /* players dos cases */
