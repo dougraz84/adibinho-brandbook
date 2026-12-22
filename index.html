@@ -24,15 +24,14 @@
 <header id="nav">
   <a class="brand" href="#hero" aria-label="Início"><img src="assets/img/recortes/logo-linha.webp" alt="Adibinho"></a>
   <nav class="links" aria-label="Seções">
-    <a href="#episodio" data-ep-link>Episódio</a>
-    <a href="#ideia">Ideia</a>
+    <a href="#videos">Vídeos</a>
+    <a href="#ideias">Ideias</a>
     <a href="#personagem">Personagem</a>
     <a href="#turma">Turma</a>
-    <a href="#saga">Saga</a>
     <a href="#universo">Universo</a>
     <a href="#marca">Marca</a>
     <a href="#som">Som</a>
-    <a href="#cases">Cases</a>
+    <a href="#chuteiras">Chuteiras</a>
     <a href="#ecossistema">Ecossistema</a>
   </nav>
   <button id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -53,7 +52,7 @@
       <p class="tagline">Da várzea ao estádio lotado, <mark>uma promessa de cada vez.</mark></p>
       <p class="hero-sub">Um desenho animado sobre um atacante de 15 anos que promete grande demais e sempre dá um jeito de cumprir. A saga sai aos sábados, os shorts saem a semana inteira, e o universo está pronto para sair da tela.</p>
       <div class="cta">
-        <a class="btn btn-k" id="heroCta" href="#episodio"><span class="tri"></span><span data-noep="Ver os cases">Assistir ao episódio</span></a>
+        <a class="btn btn-k" href="#videos"><span class="tri"></span><span>Assistir aos vídeos</span></a>
         <a class="btn btn-w" href="#turma">Conhecer a turma</a>
       </div>
     </div>
@@ -68,20 +67,44 @@
       </div>
     </div>
   </div>
-  <a class="scroll-hint" href="#ideia" aria-label="Rolar para a próxima seção"><span></span></a>
+  <a class="scroll-hint" href="#videos" aria-label="Rolar para a próxima seção"><span></span></a>
 </section>
 
-<section id="episodio" class="ep-sec">
+<!-- 01 VIDEOS -->
+<section id="videos" class="ep-sec">
   <div class="stars" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="ep-head reveal">
-      <span class="tag t-y">Episódio modelo · horizontal · 1min11</span>
-      <h2 class="t-out">Da várzea ao profissional.</h2>
-      <p class="lead">No formato horizontal, a série conta a trajetória dele. Este episódio abre no auge, com o troféu no palco, e volta para o começo: o sofá de casa, a escola rindo da promessa e a quadra onde ele vai ter que provar.</p>
-    </div>
-    <div class="player ep-player reveal" data-player>
-      <video preload="metadata" playsinline poster="assets/video/ep-modelo.jpg" data-src="assets/video/ep-modelo.mp4"></video>
-      <button class="big-play" aria-label="Assistir ao episódio modelo"><span class="tri"></span></button>
+    <header class="sec-head reveal">
+      <span class="num">01</span>
+      <span class="eyebrow">Os vídeos</span>
+      <h2 class="t-out">Dois formatos, um só menino.</h2>
+      <p class="lead">No horizontal, a série conta a trajetória dele da várzea ao profissional. No vertical, ele mesmo vira youtuber. Os dois já existem: é só dar o play.</p>
+    </header>
+    <div class="vids">
+      <article class="vid vid-h reveal">
+        <div class="player" data-player>
+          <video preload="metadata" playsinline poster="assets/video/ep-modelo.jpg" src="assets/video/ep-modelo.mp4"></video>
+          <button class="big-play" aria-label="Assistir ao episódio modelo"><span class="tri"></span></button>
+        </div>
+        <div class="vid-txt">
+          <span class="tag t-y">Horizontal · episódio modelo · 1min11</span>
+          <h3>A trajetória</h3>
+          <p>Abre no auge, com o troféu no palco, e volta para o começo: o sofá de casa, a escola rindo da promessa e a quadra onde ele vai ter que provar.</p>
+        </div>
+      </article>
+      <article class="vid vid-v reveal" style="--d:.1s">
+        <div class="phone"><div class="notch"></div>
+          <div class="player" data-player>
+            <video preload="metadata" playsinline poster="assets/video/short01.jpg" src="assets/video/short01.mp4"></video>
+            <button class="big-play" aria-label="Assistir ao short"><span class="tri"></span></button>
+          </div>
+        </div>
+        <div class="vid-txt">
+          <span class="tag t-sky">Vertical · short · 12 s</span>
+          <h3>O canal do Adibinho</h3>
+          <p>Selfie no gramado, três chuteiras nas pilastras e a voz oficial falando direto com quem assiste.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -93,51 +116,111 @@
   </div>
 </div>
 
-<!-- 01 IDEIA -->
-<section id="ideia" class="sec paper">
+<!-- 02 IDEIAS -->
+<section id="ideias" class="sec night">
+  <div class="stars" aria-hidden="true"></div>
   <div class="wrap">
     <header class="sec-head reveal">
-      <span class="num">01</span>
-      <span class="eyebrow">A ideia</span>
-      <h2>Um menino do campinho de terra que promete o impossível.</h2>
-      <p class="lead">Adibinho é atacante, vendedor nato e otimista sem freio. Cada vez que alguém duvida dele, ele promete mais. O desenho acompanha essa mania virar carreira, degrau por degrau, até a camisa 10 num estádio cheio.</p>
+      <span class="num">02</span>
+      <span class="eyebrow">As ideias</span>
+      <h2 class="t-out">Um menino do campinho que promete o impossível.</h2>
+      <p class="lead">Adibinho é atacante, vendedor nato e otimista sem freio. Cada vez que alguém duvida dele, ele promete mais. Dessa mania saem os vídeos dos dois formatos.</p>
     </header>
 
-    <div class="pillars">
-      <article class="card pillar reveal">
-        <div class="pic"><img loading="lazy" src="assets/img/cen-estadio-sonho.webp" alt="Estádio dos sonhos lotado, à noite"></div>
-        <div class="pad">
-          <span class="tag t-y">Longos · sábado</span>
-          <h3>A saga</h3>
-          <p>No horizontal, a trajetória dele da várzea ao profissional, em episódios de 8 a 11 minutos. Cada temporada é um degrau: várzea, peneira, base e profissional.</p>
-        </div>
-      </article>
-      <article class="card pillar reveal" style="--d:.1s">
-        <div class="pic"><img loading="lazy" src="assets/video/short01.jpg" alt="Adibinho gravando uma selfie no gramado, com três chuteiras nas pilastras"></div>
-        <div class="pad">
-          <span class="tag t-sky">Shorts · vertical</span>
-          <h3>O canal do Adibinho</h3>
-          <p>No vertical, ele mesmo vira youtuber e testa uma ideia absurda por vídeo. E se eu descobrisse a bola mais pesada do mundo?</p>
-        </div>
-      </article>
-      <article class="card pillar reveal" style="--d:.2s">
-        <div class="pic"><img loading="lazy" src="assets/img/eco-brinquedos.webp" alt="Boneco colecionável do Adibinho e pelúcia do Urso"></div>
-        <div class="pad">
-          <span class="tag t-o">Fora da tela</span>
-          <h3>O universo</h3>
-          <p>Personagens com visual, voz e bordão fixos, pensados para virar produto, brinquedo, gibi e figurinha.</p>
-        </div>
-      </article>
+    <div class="fmt-head reveal">
+      <span class="tag t-y">Horizontal · episódios de 8 a 11 minutos</span>
+      <h3 class="sub-title">A jornada: quatro temporadas, quatro degraus</h3>
+      <p class="sub-lead">Cada temporada tem cerca de dez episódios que se entendem sozinhos, e o degrau só sobe no último episódio de cada uma.</p>
     </div>
+    <ol class="seasons">
+      <li class="season reveal">
+        <div class="s-pic"><img loading="lazy" src="assets/img/jornada-varzea.webp" alt="Adibinho correndo com a bola no campinho de terra do bairro"><span class="s-n">T1</span></div>
+        <div class="s-body">
+          <h3>A Várzea</h3>
+          <p><b>Onde:</b> o campinho de terra e o time da rua.<br><b>Missão:</b> levar o time ao torneio da cidade.<br><b>Final:</b> a decisão na lama, valendo uma chance na peneira.</p>
+          <ul class="eps"><li>O último escolhido no par ou ímpar</li><li>O Adibinho deu uma caneta… de verdade?!</li><li>Prometi 100 torcedores na várzea</li><li>A final na lama</li></ul>
+        </div>
+      </li>
+      <li class="season reveal">
+        <div class="s-pic"><img loading="lazy" src="assets/img/jornada-peneira.webp" alt="Adibinho de colete na fila da peneira"><span class="s-n">T2</span></div>
+        <div class="s-body">
+          <h3>A Peneira</h3>
+          <p><b>Onde:</b> de peneira em peneira, com a turma inteira junto.<br><b>Missão:</b> passar numa peneira.<br><b>Final:</b> aprovado na base do clube dos sonhos.</p>
+          <ul class="eps"><li>3 mil atacantes e uma vaga</li><li>O ônibus quebrou no meio da estrada</li><li>O Japa apagou o vídeo da peneira</li><li>Aprovado?!</li></ul>
+        </div>
+      </li>
+      <li class="season reveal">
+        <div class="s-pic"><img loading="lazy" src="assets/img/jornada-base.webp" alt="Adibinho treinando entre cones no centro de treinamento da base"><span class="s-n">T3</span></div>
+        <div class="s-body">
+          <h3>A Base</h3>
+          <p><b>Onde:</b> alojamento, escola e treino.<br><b>Missão:</b> ganhar a camisa 10 do time da base.<br><b>Final:</b> a primeira convocação.</p>
+          <ul class="eps"><li>Chuteira de fogo, de gelo ou de raio?</li><li>Perna de pau?!</li><li>Prova de matemática no dia do clássico</li><li>Convocado!</li></ul>
+        </div>
+      </li>
+      <li class="season reveal">
+        <div class="s-pic"><img loading="lazy" src="assets/img/jornada-profissional.webp" alt="Adibinho entrando no estádio lotado à noite"><span class="s-n">T4</span></div>
+        <div class="s-body">
+          <h3>O Profissional</h3>
+          <p><b>Onde:</b> o estádio.<br><b>Missão:</b> estrear e segurar a vaga.<br><b>Final:</b> uma decisão de estádio cheio e a volta ao campinho.</p>
+          <ul class="eps"><li>Estreia: o menino do campinho no estádio</li><li>Pênalti no último minuto</li><li>A volta ao campinho</li></ul>
+        </div>
+      </li>
+    </ol>
+
+    <div class="engine reveal">
+      <h3 class="sub-title">O motor de cada episódio</h3>
+      <p class="sub-lead">Toda história nasce de uma promessa grande demais. A linha abaixo mostra um episódio de 11 minutos.</p>
+      <div class="eng-bar" id="engBar">
+        <button data-s="0" data-d="15" data-k="Gancho" data-t="0:00 · Flash-forward do clímax. Depois, a cartela: “Uma semana antes.”" style="--c:#FF7A1A">Gancho</button>
+        <button data-s="15" data-d="75" data-k="Problema com prazo" data-t="0:15 · O jogo de domingo, a peneira de sábado, o torneio daqui a cinco dias." style="--c:#FFD301">Prazo</button>
+        <button data-s="90" data-d="60" data-k="A promessa" data-t="1:30 · Ele grava para o canal: “Se a gente ganhar, eu levo o bairro inteiro pro estádio.” Viraliza e não tem volta." style="--c:#FF5A5F">Promessa</button>
+        <button data-s="150" data-d="270" data-k="Escalada" data-t="2:30 · Treino, plano que dá errado, cartelas de tempo (“3 dias para a final”) e uma trama B com a turma." style="--c:#56BEF1">Escalada</button>
+        <button data-s="420" data-d="90" data-k="Fundo do poço" data-t="7:00 · A promessa parece impossível." style="--c:#7C6CF2">Fundo do poço</button>
+        <button data-s="510" data-d="120" data-k="Clímax em campo" data-t="8:30 · O gol decisivo, ou o passe para o amigo marcar." style="--c:#3DBA4E">Clímax</button>
+        <button data-s="630" data-d="30" data-k="Virada" data-t="10:30 · Ele cumpre e entrega mais do que prometeu. Moral leve: botar a cara e o time em primeiro lugar." style="--c:#FFB000">Virada</button>
+        <button data-s="660" data-d="12" data-k="Fecho fixo" data-t="10:50 · “É pouco?” e o convite: “Vai lá no meu canal ver minha reação a esse gol!”" style="--c:#111">É pouco?</button>
+        <span class="playhead" id="playhead"></span>
+      </div>
+      <div class="eng-info"><b id="engK">Gancho</b><span id="engT">0:00 · Flash-forward do clímax. Depois, a cartela: “Uma semana antes.”</span></div>
+    </div>
+
+    <div class="formats reveal">
+      <span class="tag t-sky">Vertical · shorts de 20 a 40 segundos</span>
+      <h3 class="sub-title">Os shorts: e se…?</h3>
+      <p class="sub-lead">No vertical, o Adibinho youtuber testa uma ideia absurda por vídeo.</p>
+      <ul class="whatif">
+        <li>E se eu descobrisse a <b>bola mais pesada do mundo?</b></li>
+        <li>E se eu chutasse <b>na trave 3 vezes seguidas?</b></li>
+        <li>E se o goleiro <b>crescesse a cada gol?</b></li>
+        <li>E se eu jogasse com <b>uma chuteira de fogo, uma de gelo e uma de raio?</b></li>
+        <li>E se a trave fosse do tamanho de <b>uma caixa de sapato?</b></li>
+        <li>E se <b>o Urso fosse o goleiro?</b></li>
+        <li>E se eu fizesse um gol de bicicleta… <b>de bicicleta?</b></li>
+        <li>E se <b>a bola fugisse de mim?</b></li>
+        <li>E se o campinho <b>virasse uma pista de gelo?</b></li>
+      </ul>
+    </div>
+
+    <div class="literal reveal">
+      <h3 class="sub-title">Futebol ao pé da letra</h3>
+      <p class="sub-lead">A piada visual da série: expressões do futebol viram coisas de verdade na tela.</p>
+      <div class="lit-grid">
+        <div class="lit"><span class="lit-q">“Dar uma caneta”</span><span class="lit-a">o drible vira uma caneta gigante, de verdade</span></div>
+        <div class="lit"><span class="lit-q">“Gol de placa”</span><span class="lit-a">a cidade instala uma placa de verdade no campinho</span></div>
+        <div class="lit"><span class="lit-q">“Perna de pau”</span><span class="lit-a">depois de um jogo ruim, as pernas viram madeira</span></div>
+        <div class="lit"><span class="lit-q">“Tirar o goleiro pra dançar”</span><span class="lit-a">o goleiro sai dançando, de verdade</span></div>
+      </div>
+    </div>
+
   </div>
 </section>
 
-<!-- 02 PERSONAGEM -->
+<!-- 03 PERSONAGEM -->
 <section id="personagem" class="sec sky">
   <div class="clouds" aria-hidden="true"></div>
   <div class="wrap">
     <header class="sec-head reveal">
-      <span class="num">02</span>
+      <span class="num">03</span>
       <span class="eyebrow">O personagem</span>
       <h2 class="t-out">Adibinho, camisa 10.</h2>
     </header>
@@ -197,12 +280,12 @@
   </div>
 </section>
 
-<!-- 03 TURMA -->
+<!-- 04 TURMA -->
 <section id="turma" class="sec yellow">
   <div class="dots" aria-hidden="true"></div>
   <div class="wrap">
     <header class="sec-head reveal">
-      <span class="num">03</span>
+      <span class="num">04</span>
       <span class="eyebrow">A turma</span>
       <h2>Ninguém chega lá sozinho.</h2>
       <p class="lead">Quatro amigos fixos, cada um com uma função na história, uma voz e um bordão. Toque no botão de cada um para ouvir.</p>
@@ -251,114 +334,9 @@
       </article>
     </div>
 
-    <div class="extras">
-      <article class="card extra wide reveal">
-        <img loading="lazy" src="assets/img/olheiro.webp" alt="Silhueta do olheiro na janela da sala de aula, com prancheta e apito">
-        <div class="pad"><h3>O olheiro</h3><p>Uma silhueta que aparece nos jogos importantes, sempre de prancheta. Ninguém sabe de qual clube ele é.</p></div>
-      </article>
-      <article class="card extra wide reveal" style="--d:.08s">
-        <img loading="lazy" src="assets/img/recortes/colegas.webp" alt="Colegas e professores da escola" class="on-white">
-        <div class="pad"><h3>A escola</h3><p>Colegas e professores que riem das promessas dele e, no fim do episódio, viram torcida.</p></div>
-      </article>
-      <article class="card extra mini reveal" style="--d:.1s"><div class="pad"><span class="ic">★</span><h3>O rival da chuteira de ouro</h3><p>Rico e cheio de equipamento caro. Vira amigo na base.</p></div></article>
-      <article class="card extra mini reveal" style="--d:.16s"><div class="pad"><span class="ic">✎</span><h3>O empresário trapalhão</h3><p>Tenta comprar o passe do Adibinho com propostas absurdas.</p></div></article>
-      <article class="card extra mini reveal" style="--d:.22s"><div class="pad"><span class="ic">♥</span><h3>A família da Kombi amarela</h3><p>Leva o time inteiro para os jogos. O pai é sempre carinhoso.</p></div></article>
-    </div>
   </div>
 </section>
 
-<!-- 04 SAGA -->
-<section id="saga" class="sec night">
-  <div class="stars" aria-hidden="true"></div>
-  <div class="wrap">
-    <header class="sec-head reveal">
-      <span class="num">04</span>
-      <span class="eyebrow">A saga</span>
-      <h2 class="t-out">Quatro temporadas, quatro degraus.</h2>
-      <p class="lead">No horizontal, a trajetória da várzea ao profissional. Cada temporada tem cerca de dez episódios que se entendem sozinhos, e o degrau só sobe no último episódio de cada uma.</p>
-    </header>
-
-    <ol class="seasons">
-      <li class="season reveal">
-        <div class="s-pic"><img loading="lazy" src="assets/img/cen-campo-terra.webp" alt="Campinho de terra com o morro de casas atrás"><span class="s-n">T1</span></div>
-        <div class="s-body">
-          <h3>A Várzea</h3>
-          <p><b>Onde:</b> o campinho de terra e o time da rua.<br><b>Missão:</b> levar o time ao torneio da cidade.<br><b>Final:</b> a decisão na lama, com um olheiro na arquibancada.</p>
-          <ul class="eps"><li>O último escolhido no par ou ímpar</li><li>O Adibinho deu uma caneta… de verdade?!</li><li>Prometi 100 torcedores na várzea</li><li>A final na lama</li></ul>
-        </div>
-      </li>
-      <li class="season reveal">
-        <div class="s-pic"><img loading="lazy" src="assets/img/cen-gramado.webp" alt="Gramado de treino com pilastras"><span class="s-n">T2</span></div>
-        <div class="s-body">
-          <h3>A Peneira</h3>
-          <p><b>Onde:</b> de peneira em peneira, numa Kombi amarela.<br><b>Missão:</b> passar numa peneira.<br><b>Final:</b> aprovado na base do clube dos sonhos.</p>
-          <ul class="eps"><li>3 mil atacantes e uma vaga</li><li>A Kombi quebrou no meio da estrada</li><li>O olheiro sumiu</li><li>Aprovado?!</li></ul>
-        </div>
-      </li>
-      <li class="season reveal">
-        <div class="s-pic"><img loading="lazy" src="assets/img/cen-escola.webp" alt="A escola vista de cima"><span class="s-n">T3</span></div>
-        <div class="s-body">
-          <h3>A Base</h3>
-          <p><b>Onde:</b> alojamento, escola e treino.<br><b>Missão:</b> ganhar a vaga do atacante rival.<br><b>Final:</b> a primeira convocação.</p>
-          <ul class="eps"><li>O rival tem chuteira de ouro</li><li>Perna de pau?!</li><li>Prova de matemática no dia do clássico</li><li>Convocado!</li></ul>
-        </div>
-      </li>
-      <li class="season reveal">
-        <div class="s-pic"><img loading="lazy" src="assets/img/cen-estadio-gigante.webp" alt="Estádio gigante lotado à noite"><span class="s-n">T4</span></div>
-        <div class="s-body">
-          <h3>O Profissional</h3>
-          <p><b>Onde:</b> o estádio.<br><b>Missão:</b> estrear e segurar a vaga.<br><b>Final:</b> uma decisão de estádio cheio e a volta ao campinho.</p>
-          <ul class="eps"><li>Estreia: o menino do campinho no estádio</li><li>Pênalti no último minuto</li><li>A volta ao campinho</li></ul>
-        </div>
-      </li>
-    </ol>
-
-    <div class="engine reveal">
-      <h3 class="sub-title">O motor de cada episódio</h3>
-      <p class="sub-lead">Toda história nasce de uma promessa grande demais. A linha abaixo mostra um episódio de 11 minutos.</p>
-      <div class="eng-bar" id="engBar">
-        <button data-s="0" data-d="15" data-k="Gancho" data-t="0:00 · Flash-forward do clímax. Depois, a cartela: “Uma semana antes.”" style="--c:#FF7A1A">Gancho</button>
-        <button data-s="15" data-d="75" data-k="Problema com prazo" data-t="0:15 · O jogo de domingo, a peneira de sábado, o torneio daqui a cinco dias." style="--c:#FFD301">Prazo</button>
-        <button data-s="90" data-d="60" data-k="A promessa" data-t="1:30 · Ele grava para o canal: “Se a gente ganhar, eu levo o bairro inteiro pro estádio.” Viraliza e não tem volta." style="--c:#FF5A5F">Promessa</button>
-        <button data-s="150" data-d="270" data-k="Escalada" data-t="2:30 · Treino, plano que dá errado, cartelas de tempo (“3 dias para a final”) e uma trama B com a turma." style="--c:#56BEF1">Escalada</button>
-        <button data-s="420" data-d="90" data-k="Fundo do poço" data-t="7:00 · A promessa parece impossível." style="--c:#7C6CF2">Fundo do poço</button>
-        <button data-s="510" data-d="120" data-k="Clímax em campo" data-t="8:30 · O gol decisivo, ou o passe para o amigo marcar." style="--c:#3DBA4E">Clímax</button>
-        <button data-s="630" data-d="30" data-k="Virada" data-t="10:30 · Ele cumpre e entrega mais do que prometeu. Moral leve: botar a cara e o time em primeiro lugar." style="--c:#FFB000">Virada</button>
-        <button data-s="660" data-d="12" data-k="Fecho fixo" data-t="10:50 · “É pouco?” e o convite: “Vai lá no meu canal ver minha reação a esse gol!”" style="--c:#111">É pouco?</button>
-        <span class="playhead" id="playhead"></span>
-      </div>
-      <div class="eng-info"><b id="engK">Gancho</b><span id="engT">0:00 · Flash-forward do clímax. Depois, a cartela: “Uma semana antes.”</span></div>
-    </div>
-
-    <div class="literal reveal">
-      <h3 class="sub-title">Futebol ao pé da letra</h3>
-      <p class="sub-lead">A piada visual da série: expressões do futebol viram coisas de verdade na tela.</p>
-      <div class="lit-grid">
-        <div class="lit"><span class="lit-q">“Dar uma caneta”</span><span class="lit-a">o drible vira uma caneta gigante, de verdade</span></div>
-        <div class="lit"><span class="lit-q">“Gol de placa”</span><span class="lit-a">a cidade instala uma placa de verdade no campinho</span></div>
-        <div class="lit"><span class="lit-q">“Perna de pau”</span><span class="lit-a">depois de um jogo ruim, as pernas viram madeira</span></div>
-        <div class="lit"><span class="lit-q">“Tirar o goleiro pra dançar”</span><span class="lit-a">o goleiro sai dançando, de verdade</span></div>
-      </div>
-    </div>
-
-    <div class="formats reveal">
-      <h3 class="sub-title">Os shorts: e se…?</h3>
-      <p class="sub-lead">No vertical, o Adibinho youtuber testa uma ideia absurda por vídeo, de 20 a 40 segundos.</p>
-      <ul class="whatif">
-        <li>E se eu descobrisse a <b>bola mais pesada do mundo?</b></li>
-        <li>E se eu chutasse <b>na trave 3 vezes seguidas?</b></li>
-        <li>E se o goleiro <b>crescesse a cada gol?</b></li>
-        <li>E se eu jogasse com <b>uma chuteira de fogo, uma de gelo e uma de raio?</b></li>
-        <li>E se a trave fosse do tamanho de <b>uma caixa de sapato?</b></li>
-        <li>E se <b>o Urso fosse o goleiro?</b></li>
-        <li>E se eu fizesse um gol de bicicleta… <b>de bicicleta?</b></li>
-        <li>E se <b>a bola fugisse de mim?</b></li>
-        <li>E se o campinho <b>virasse uma pista de gelo?</b></li>
-      </ul>
-    </div>
-    </div>
-  </div>
-</section>
 
 <!-- 05 UNIVERSO -->
 <section id="universo" class="sec paper">
@@ -461,7 +439,7 @@
 
     <div class="brand-rules">
       <div class="card br reveal"><div class="pad"><span class="tag t-y">Títulos</span><h3>ADIBINHO + verbo + absurdo + ?!</h3><p>“O ADIBINHO DEU UMA CANETA… DE VERDADE?!”</p></div></div>
-      <div class="card br reveal" style="--d:.08s"><div class="pad"><span class="tag t-y">Thumbnail</span><h3>Rosto grande e uma ideia só</h3><p>Expressão exagerada mais um elemento da premissa: a caneta gigante, a Kombi, a perna de pau. Sem texto, com o logo no canto.</p></div></div>
+      <div class="card br reveal" style="--d:.08s"><div class="pad"><span class="tag t-y">Thumbnail</span><h3>Rosto grande e uma ideia só</h3><p>Expressão exagerada mais um elemento da premissa: a caneta gigante, a bola de ferro, a perna de pau. No máximo três palavras, com o logo no canto.</p></div></div>
       <div class="card br reveal" style="--d:.16s"><div class="pad"><span class="tag t-y">Ritmo</span><h3>1 episódio + 3 shorts</h3><p>Episódio no sábado, 2 ou 3 shorts por semana e uma compilação de 30 minutos a cada 4 ou 5 episódios.</p></div></div>
     </div>
 
@@ -496,15 +474,15 @@
   </div>
 </section>
 
-<!-- 08 CASES -->
-<section id="cases" class="sec night">
+<!-- 08 CHUTEIRAS -->
+<section id="chuteiras" class="sec night">
   <div class="stars" aria-hidden="true"></div>
   <div class="wrap">
     <header class="sec-head reveal">
       <span class="num">08</span>
-      <span class="eyebrow">Cases</span>
-      <h2 class="t-out">Já tem vídeo rodando.</h2>
-      <p class="lead">Dois shorts prontos e o sistema de chuteiras, que já mostram o tom do canal no vertical.</p>
+      <span class="eyebrow">As chuteiras</span>
+      <h2 class="t-out">Cada chuteira tem nível.</h2>
+      <p class="lead">Um HUD de game entra fixo em cima de cada chuteira, com atributos, nível e raridade contando na hora. Funciona nos vídeos e já é a ponte para um jogo.</p>
     </header>
 
 
@@ -518,8 +496,8 @@
         </div>
         <div class="case-txt">
           <span class="tag t-sky">Short · 10 s · 9:16</span>
-          <h3>As chuteiras têm nível</h3>
-          <p>Um HUD de game entra fixo em cima de cada chuteira, com atributos, nível e raridade contando na hora. É a ponte entre o desenho e um jogo.</p>
+          <h3>Fogo, gelo ou velocidade?</h3>
+          <p>O short em que as três chuteiras ganham HUD de game, com os números subindo na tela.</p>
         </div>
       </article>
 
@@ -551,19 +529,6 @@
       </div>
     </div>
 
-    <article class="case case-short alt reveal">
-      <div class="phone"><div class="notch"></div>
-        <div class="player" data-player>
-          <video preload="metadata" playsinline poster="assets/video/short01.jpg" src="assets/video/short01.mp4"></video>
-          <button class="big-play" aria-label="Assistir ao short da escolha da chuteira"><span class="tri"></span></button>
-        </div>
-      </div>
-      <div class="case-txt">
-        <span class="tag t-o">Short · 12 s · 9:16</span>
-        <h3>Qual chuteira eu uso hoje?</h3>
-        <p>O formato youtuber em estado puro: selfie no gramado, três chuteiras nas pilastras e a voz oficial do personagem falando direto com quem assiste.</p>
-      </div>
-    </article>
   </div>
 </section>
 

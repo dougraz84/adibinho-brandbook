@@ -80,16 +80,6 @@
     player.play().then(() => { curBtn = b; b.classList.add('playing'); }).catch(() => {});
   }));
 
-  /* o case do episódio só aparece quando o arquivo está no ar */
-  const epSec = $('#episodio');
-  if (epSec) fetch('assets/video/ep-modelo.mp4', { method: 'HEAD' })
-    .then(r => { if (!r.ok) throw new Error('sem episódio'); const v = $('video', epSec); v.src = v.dataset.src; })
-    .catch(() => {
-      epSec.remove();
-      $$('[data-ep-link]').forEach(a => a.remove());
-      $$('[data-noep]').forEach(el => { el.textContent = el.dataset.noep; });
-      const cta = $('#heroCta'); if (cta) cta.setAttribute('href', '#cases');
-    });
 
   /* players dos cases */
   $$('[data-player]').forEach(p => {

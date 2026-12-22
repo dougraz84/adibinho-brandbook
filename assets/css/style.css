@@ -91,7 +91,18 @@ mark{background:var(--k);color:var(--y);padding:0 .18em;border-radius:8px;-webki
 @keyframes wheel{to{transform:translateY(18px);opacity:0}}
 
 /* EPISODIO */
-.ep-sec{position:relative;overflow:hidden;isolation:isolate;padding:clamp(70px,8vw,110px) 0 clamp(90px,9vw,130px);background:radial-gradient(1200px 600px at 70% 0%, #2C4677 0%, var(--night) 45%, var(--night2) 100%);color:#fff;border-top:6px solid var(--k)}
+.ep-sec{position:relative;overflow:hidden;isolation:isolate;padding:clamp(70px,8vw,110px) 0 clamp(90px,9vw,130px);background:radial-gradient(1000px 520px at 50% 0%, #2B2B2B 0%, #141414 55%, #0B0B0B 100%);color:#fff;border-top:6px solid var(--k)}
+#videos .sec-head{max-width:none;margin-bottom:34px}
+#videos .sec-head h2{margin:14px 0 8px}
+#videos .sec-head .lead{max-width:72ch}
+.vids{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,4vw,56px);align-items:start}
+.vid-txt{margin-top:22px;max-width:640px}
+.vid-txt h3{font-size:clamp(28px,2.6vw,38px);color:var(--y);margin:12px 0 8px}
+.vid-txt p{font-size:17px;margin:0;opacity:.92}
+.vid-v{display:flex;flex-direction:column;align-items:center;text-align:center}
+.vid-v .vid-txt{max-width:320px}
+.fmt-head{margin-bottom:34px}
+.fmt-head .tag,.formats>.tag{margin-bottom:12px}
 .ep-head{max-width:860px;margin:0 auto 34px;text-align:center}
 .ep-head .lead{margin:0 auto}
 .ep-head h2{margin:16px 0 14px}
@@ -456,7 +467,7 @@ blockquote{margin:6px 0 12px;font-family:var(--display);font-size:19px;line-heig
   .eco{grid-template-columns:repeat(2,1fr)}
   .tile.t-span3{grid-column:span 2}
   .shots{grid-template-columns:repeat(2,1fr)}
-  .case-row{grid-template-columns:1fr}
+  .case-row,.vids{grid-template-columns:1fr}
   .expr{grid-template-columns:repeat(3,1fr)}
   .extras{grid-template-columns:1fr 1fr}
   .extra.wide{grid-column:span 2}
