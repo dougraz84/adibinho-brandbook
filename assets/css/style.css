@@ -507,3 +507,31 @@ blockquote{margin:6px 0 12px;font-family:var(--display);font-size:19px;line-heig
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* SLIDE DE VIDEOS */
+.vslide{max-width:1120px;margin:0 auto}
+.vs-tabs{display:flex;width:max-content;max-width:100%;margin:0 auto 22px;padding:5px;gap:4px;background:#000;border:3px solid var(--y);border-radius:999px}
+.vs-tabs button{font-family:var(--display);font-size:18px;letter-spacing:.4px;color:#fff;background:transparent;border:0;border-radius:999px;padding:9px 24px;cursor:pointer;transition:background .2s,color .2s}
+.vs-tabs button.on{background:var(--y);color:var(--k)}
+.vs-stage{position:relative}
+.vs-track{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .35s ease}
+.vs-track::-webkit-scrollbar{display:none}
+.vs-item{flex:0 0 100%;min-width:0;box-sizing:border-box;scroll-snap-align:center;scroll-snap-stop:always;padding:6px 84px 20px;text-align:center}
+.vs-item .vid-txt{max-width:640px;margin-inline:auto}
+.vs-item .player video{aspect-ratio:16/9}
+.vs-item .phone .player video{aspect-ratio:9/16}
+.vs-arrow{position:absolute;z-index:4;top:var(--ay,40%);translate:0 -50%;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:var(--y);border:var(--bw) solid #000;box-shadow:4px 4px 0 #000;cursor:pointer;transition:opacity .2s,scale .15s,top .35s ease}
+.vs-arrow span{width:14px;height:14px;border:solid #000;border-width:5px 5px 0 0;rotate:45deg;margin-left:-6px}
+.vs-prev span{rotate:-135deg;margin-left:6px}
+.vs-prev{left:0}.vs-next{right:0}
+.vs-arrow:hover{scale:1.08}
+.vs-arrow:disabled{opacity:0;pointer-events:none}
+.vs-tabs button:focus-visible,.vs-arrow:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:760px){
+  .vs-item{padding:4px 12px 18px 2px}
+  .vs-item.vid-v{padding-inline:2px}
+  .vs-item .phone{width:min(250px,64vw)}
+  .vs-arrow{width:46px;height:46px}
+  .vs-arrow span{width:11px;height:11px;border-width:4px 4px 0 0}
+  .vs-prev{left:-8px}.vs-next{right:-8px}
+}

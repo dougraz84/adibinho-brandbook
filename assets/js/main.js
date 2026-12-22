@@ -94,6 +94,42 @@
     v.addEventListener('ended', () => p.classList.remove('playing'));
   });
 
+  /* slide de vídeos: horizontal / vertical */
+  const vs = $('#vslide');
+  if (vs) {
+    const track = $('.vs-track', vs), items = $$('.vs-item', vs), tabs = $$('.vs-tabs button', vs);
+    const prev = $('.vs-prev', vs), next = $('.vs-next', vs), stage = $('.vs-stage', vs);
+    let cur = 0;
+    const fit = () => {
+      const it = items[cur], box = it.firstElementChild;
+      track.style.height = it.offsetHeight + 'px';
+      stage.style.setProperty('--ay', (box.offsetHeight / 2 + 6) + 'px');
+    };
+    const set = i => {
+      if (i !== cur) $$('video', items[cur]).forEach(v => v.pause());
+      cur = i;
+      tabs.forEach((t, n) => { t.classList.toggle('on', n === i); t.setAttribute('aria-pressed', n === i); });
+      items.forEach((it, n) => { it.inert = n !== i; });
+      prev.disabled = i === 0; next.disabled = i === items.length - 1;
+      fit();
+    };
+    const go = i => {
+      i = Math.max(0, Math.min(items.length - 1, i));
+      track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+    };
+    tabs.forEach((t, i) => t.addEventListener('click', () => go(i)));
+    prev.addEventListener('click', () => go(cur - 1));
+    next.addEventListener('click', () => go(cur + 1));
+    track.addEventListener('scroll', () => {
+      const i = Math.round(track.scrollLeft / track.clientWidth);
+      if (i !== cur) set(i);
+    }, { passive: true });
+    addEventListener('resize', () => { track.scrollTo({ left: cur * track.clientWidth, behavior: 'auto' }); fit(); });
+    new ResizeObserver(fit).observe(items[0]);
+    new ResizeObserver(fit).observe(items[1]);
+    set(0);
+  }
+
   /* HUD das chuteiras */
   $$('.hud').forEach(h => {
     $$('.stat', h).forEach(s => { const g = $('.segs', s); g.innerHTML = '<b></b>'.repeat(10); });

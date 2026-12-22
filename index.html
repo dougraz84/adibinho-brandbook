@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800;900&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
 
@@ -73,31 +73,41 @@
       <span class="num">01</span>
       <span class="eyebrow">Os vídeos</span>
     </header>
-    <div class="vids">
-      <article class="vid vid-h reveal">
-        <div class="player" data-player>
-          <video preload="metadata" playsinline poster="assets/video/ep-modelo.jpg" src="assets/video/ep-modelo.mp4"></video>
-          <button class="big-play" aria-label="Assistir ao episódio modelo"><span class="tri"></span></button>
+    <div class="vslide reveal" id="vslide" role="region" aria-label="Vídeos do Adibinho">
+      <div class="vs-tabs" role="group" aria-label="Escolher o formato">
+        <button type="button" class="on" aria-pressed="true">Horizontal</button>
+        <button type="button" aria-pressed="false">Vertical</button>
+      </div>
+      <div class="vs-stage">
+        <button type="button" class="vs-arrow vs-prev" aria-label="Vídeo anterior"><span></span></button>
+        <div class="vs-track">
+          <article class="vs-item vid-h">
+            <div class="player" data-player>
+              <video preload="metadata" playsinline poster="assets/video/ep-modelo.jpg" src="assets/video/ep-modelo.mp4"></video>
+              <button class="big-play" aria-label="Assistir ao episódio modelo"><span class="tri"></span></button>
+            </div>
+            <div class="vid-txt">
+              <span class="tag t-y">Horizontal · episódio modelo · 1min11</span>
+              <h3>A trajetória</h3>
+              <p>Abre no auge, com o troféu no palco, e volta para o começo: o sofá de casa, a escola rindo da promessa e a quadra onde ele vai ter que provar.</p>
+            </div>
+          </article>
+          <article class="vs-item vid-v">
+            <div class="phone"><div class="notch"></div>
+              <div class="player" data-player>
+                <video preload="metadata" playsinline poster="assets/video/short-hud.jpg" src="assets/video/short-hud.mp4"></video>
+                <button class="big-play" aria-label="Assistir ao short"><span class="tri"></span></button>
+              </div>
+            </div>
+            <div class="vid-txt">
+              <span class="tag t-sky">Vertical · short · 10 s</span>
+              <h3>O canal do Adibinho</h3>
+              <p>Selfie no gramado, três chuteiras com ficha de videogame na tela e a voz oficial falando direto com quem assiste.</p>
+            </div>
+          </article>
         </div>
-        <div class="vid-txt">
-          <span class="tag t-y">Horizontal · episódio modelo · 1min11</span>
-          <h3>A trajetória</h3>
-          <p>Abre no auge, com o troféu no palco, e volta para o começo: o sofá de casa, a escola rindo da promessa e a quadra onde ele vai ter que provar.</p>
-        </div>
-      </article>
-      <article class="vid vid-v reveal" style="--d:.1s">
-        <div class="phone"><div class="notch"></div>
-          <div class="player" data-player>
-            <video preload="metadata" playsinline poster="assets/video/short-hud.jpg" src="assets/video/short-hud.mp4"></video>
-            <button class="big-play" aria-label="Assistir ao short"><span class="tri"></span></button>
-          </div>
-        </div>
-        <div class="vid-txt">
-          <span class="tag t-sky">Vertical · short · 10 s</span>
-          <h3>O canal do Adibinho</h3>
-          <p>Selfie no gramado, três chuteiras com ficha de videogame na tela e a voz oficial falando direto com quem assiste.</p>
-        </div>
-      </article>
+        <button type="button" class="vs-arrow vs-next" aria-label="Próximo vídeo"><span></span></button>
+      </div>
     </div>
   </div>
 </section>
@@ -116,8 +126,6 @@
     <header class="sec-head reveal">
       <span class="num">02</span>
       <span class="eyebrow">As ideias</span>
-      <h2 class="t-out">Um menino do campinho que promete o impossível.</h2>
-      <p class="lead">Adibinho é atacante, vendedor nato e otimista sem freio. Cada vez que alguém duvida dele, ele promete mais. Dessa mania saem os vídeos dos dois formatos.</p>
     </header>
 
     <div class="fmt-head reveal">
@@ -565,6 +573,6 @@
 </footer>
 
 
-<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
